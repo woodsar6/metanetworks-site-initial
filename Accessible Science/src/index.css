@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap");
+@import "tailwindcss";
+
+:root {
+  /* MSU SPaCE Lab — Muted Spartan Green & White palette  */
+  --paper: #f7faf8;
+  --surface: #ffffff;
+  --surface-tint: #ebf3ee;
+  --ink: #18453b;
+  --ink-deep: #11332c;
+  --muted: #4b655d;
+  --accent: #2c785c;
+  --accent-hover: #216049;
+  --mint: #b7d7c7;
+  --moss: #dcebe2;
+  --ochre: #e8dfb8;
+  --line: #cedcd4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  button,
+  a {
+    transition:
+      color 180ms ease,
+      background-color 180ms ease,
+      border-color 180ms ease,
+      transform 180ms ease;
+  }
+  button {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--mint);
+    color: var(--ink);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Newsreader", serif;
+  }
+  .font-mono {
+    font-family: "DM Mono", monospace;
+  }
+  .font-hand {
+    font-family: "Caveat", cursive;
+  }
+  .page-width {
+    width: min(100% - 2.5rem, 1220px);
+    margin-inline: auto;
+  }
+  .eyebrow {
+    font-family: "DM Mono", monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .button-primary {
+    border-radius: 2px;
+    background: var(--ink);
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  .button-primary:hover {
+    background: var(--accent);
+    transform: translateY(-1px);
+  }
+  .button-secondary {
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.72);
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  .button-secondary:hover {
+    background: var(--ink);
+    color: white;
+  }
+  .button-try {
+    border-radius: 999px;
+    background: var(--accent);
+    color: white;
+    font-size: 0.84rem;
+    font-weight: 700;
+  }
+  .button-try:hover {
+    background: var(--ink);
+    transform: translateY(-1px);
+  }
+  .nav-link {
+    position: relative;
+    padding-block: 1.65rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+  .nav-link::after {
+    position: absolute;
+    right: 0;
+    bottom: 0.95rem;
+    left: 0;
+    height: 2px;
+    content: "";
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+  }
+  .nav-link:hover,
+  .nav-link-active {
+    color: var(--ink);
+  }
+  .nav-link:hover::after,
+  .nav-link-active::after {
+    transform: scaleX(1);
+  }
+  .topo-pattern {
+    background-image:
+      radial-gradient(
+        circle at 10% 20%,
+        transparent 0 15%,
+        rgba(24, 69, 59, 0.04) 15.2% 15.5%,
+        transparent 15.7%
+      ),
+      radial-gradient(
+        circle at 92% 75%,
+        transparent 0 18%,
+        rgba(24, 69, 59, 0.05) 18.2% 18.5%,
+        transparent 18.7%
+      );
+    background-size:
+      480px 480px,
+      580px 580px;
+  }
+  .credit-roll-track {
+    animation: creditRoll 34s linear infinite;
+  }
+  .credit-roll-paused {
+    animation-play-state: paused;
+  }
+  .social {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: 999px;
+    color: rgb(255 255 255 / 0.75);
+  }
+}
+
+@keyframes creditRoll {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .page-width {
+    width: min(100% - 2rem, 1220px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
