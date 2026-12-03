@@ -71,7 +71,7 @@ export function TryItSection() {
           <p className="mt-4 max-w-2xl text-lg leading-8 text-[var(--muted)]">
             A hands-on space for curious visitors to connect species, decode network patterns, and
             try tagging like our lab team—with open slots reserved for upcoming quizzes and
-            minigames.
+            minigames. Working on more if wanted...
           </p>
         </div>
 
@@ -236,8 +236,7 @@ export function TryItSection() {
                   “Guess What This Web Means” Quiz
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
-                  Reserved space for an interactive quiz where visitors inspect a real interaction
-                  network and guess what ecosystem pattern or story it reveals.
+                  fun quiz?.
                 </p>
               </div>
               <div className="mt-6 rounded-[2px] border border-[var(--line)] bg-white px-4 py-3 font-mono text-[11px] text-[var(--muted)]">
@@ -256,8 +255,7 @@ export function TryItSection() {
                   “Tag Your Own Species” Minigame
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
-                  Reserved space for a bite-sized minigame where visitors read a short field
-                  observation and classify the interaction—just like our undergraduate researchers.
+                  Classify the interaction space.
                 </p>
               </div>
               <div className="mt-6 rounded-[2px] border border-[var(--line)] bg-white px-4 py-3 font-mono text-[11px] text-[var(--muted)]">

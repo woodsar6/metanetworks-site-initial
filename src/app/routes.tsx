@@ -878,7 +878,7 @@ function Science() {
               <p className="mt-6 text-lg leading-8 text-white/75">{content.text}</p>
             </div>
             <p className="mt-10 font-hand text-xl text-[var(--mint)]">
-              No gatekeeping. No jargon for jargon’s sake.
+              No jargon for jargon’s sake.
             </p>
           </div>
           <div className="p-8 md:p-12">
@@ -905,7 +905,7 @@ function Science() {
             <div>
               <p className="font-mono text-xs text-[var(--accent)] uppercase">Interactive guide</p>
               <p className="mt-2 font-display text-2xl font-semibold">
-                Types of interactions &amp; Try it! bench
+                Types of interactions &amp; Try it! 
               </p>
             </div>
             <Link
