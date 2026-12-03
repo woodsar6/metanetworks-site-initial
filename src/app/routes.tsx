@@ -18,7 +18,7 @@ import {
   TreePine,
   X,
 } from "lucide-react";
-import { createBrowserRouter, Link, NavLink, Outlet, useLocation } from "react-router";
+import { createHashRouter, Link, NavLink, Outlet, useLocation } from "react-router";
 import { HeroInteractionWeb, HeroWebBackdrop } from "./components/HeroInteractionWeb";
 import { LiveFieldSection } from "./components/LiveFieldSection";
 import { TeamWebSection } from "./components/TeamWebSection";
