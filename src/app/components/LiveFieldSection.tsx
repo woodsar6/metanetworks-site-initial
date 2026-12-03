@@ -170,8 +170,8 @@ export function LiveFieldSection({ data }: { data: LiveFieldData }) {
             </div>
 
             <p className="mt-4 text-xs leading-5 text-white/50">
-              Click any species row to fetch its organism image from Wikipedia. Ready to connect to
-              your GitHub repository CSV via{" "}
+              Click any species row to fetch its organism image from Wikipedia.
+              connect GitHub repository CSV when ready/allowed via{" "}
               <span className="font-mono">src/app/siteConfig.ts</span> (columns:{" "}
               <span className="font-mono">
                 common_name, scientific_name, date_added, interaction_count
