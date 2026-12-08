@@ -16,6 +16,7 @@ export type InteractionType = {
 
 export const interactionTypes: InteractionType[] = [
   {
+    /*works!*/
     id: "mutualism",
     name: "Mutualism",
     effect: "+ / +",
@@ -30,6 +31,7 @@ export const interactionTypes: InteractionType[] = [
       "https://education.nationalgeographic.org/resource/symbiosis-art-living-together/",
   },
   {
+    /*not found!*/
     id: "commensalism",
     name: "Commensalism",
     effect: "+ / 0",
@@ -43,6 +45,7 @@ export const interactionTypes: InteractionType[] = [
     learnMoreUrl: "https://education.nationalgeographic.org/resource/commensalism/",
   },
   {
+    /*not found!*/
     id: "parasitism",
     name: "Parasitism",
     effect: "+ / −",
@@ -56,6 +59,7 @@ export const interactionTypes: InteractionType[] = [
     learnMoreUrl: "https://education.nationalgeographic.org/resource/parasitism/",
   },
   {
+    /*just added new link*/
     id: "mobbing",
     name: "Mobbing",
     effect: "Defense",
@@ -66,9 +70,10 @@ export const interactionTypes: InteractionType[] = [
     exampleStory:
       "Blackbirds and chickadees rally together with alarm calls to chase a resting owl away from active nesting areas.",
     learnMoreLabel: "Cornell Lab: Why Birds Mob Predators",
-    learnMoreUrl: "https://www.allaboutbirds.org/news/why-do-small-birds-gang-up-on-bigger-birds/",
+    learnMoreUrl: "https://www.audubon.org/news/mobbing-when-smaller-birds-join-forces-fend-larger-birds/",
   },
   {
+    /*New link?*/
     id: "predation",
     name: "Predation",
     effect: "+ / −",
@@ -79,9 +84,10 @@ export const interactionTypes: InteractionType[] = [
     exampleStory:
       "Raptors scan open fields for small mammals, keeping herbivore numbers balanced across grasslands.",
     learnMoreLabel: "National Geographic: Predation & Food Webs",
-    learnMoreUrl: "https://education.nationalgeographic.org/resource/food-web/",
+    learnMoreUrl: "https://bio.libretexts.org/Courses/CT_State_Northwestern/General_Ecology_Ecology/Chapter_16%3A_Antagonistic_Interactions/16.1%3A_Predation/",
   },
   {
+    /*NOT FOUND!*/
     id: "competition",
     name: "Competition",
     effect: "− / −",
@@ -92,6 +98,6 @@ export const interactionTypes: InteractionType[] = [
     exampleStory:
       "Both harvest and cache autumn acorns, competing for winter food stores while inadvertently planting future oak trees.",
     learnMoreLabel: "National Geographic: Ecological Competition",
-    learnMoreUrl: "https://education.nationalgeographic.org/resource/competition/",
+    learnMoreUrl: "https://www.nature.com/scitable/knowledge/library/species-interactions-and-competition-102131429/",
   },
 ];
